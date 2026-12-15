@@ -1,0 +1,8 @@
+data/raw/
+data/derived/usage_hourly.npy
+local/
+__pycache__/
+.pytest_cache/
+.DS_Store
+logs/
+data/derived/subscription_ids.csv

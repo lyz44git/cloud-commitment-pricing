@@ -1,0 +1,193 @@
+instance_type,on_demand,product,term,purchase_option,hourly_fee,upfront_fee,effective_hourly,discount
+m5.large,0.096,RI convertible,1yr,All Upfront,0.0,577.0,0.0658675799086758,0.3138793759512938
+m5.large,0.096,RI standard,1yr,All Upfront,0.0,494.0,0.05639269406392694,0.412576103500761
+m5.large,0.096,RI convertible,1yr,No Upfront,0.071,0.0,0.071,0.26041666666666674
+m5.large,0.096,RI standard,1yr,No Upfront,0.06,0.0,0.06,0.375
+m5.large,0.096,RI convertible,1yr,Partial Upfront,0.034,294.0,0.06756164383561644,0.2962328767123288
+m5.large,0.096,RI standard,1yr,Partial Upfront,0.029,252.0,0.05776712328767124,0.39825913242009126
+m5.large,0.096,RI convertible,3yr,All Upfront,0.0,1161.0,0.04417808219178082,0.5398116438356164
+m5.large,0.096,RI standard,3yr,All Upfront,0.0,949.0,0.03611111111111111,0.6238425925925926
+m5.large,0.096,RI convertible,3yr,No Upfront,0.049,0.0,0.049,0.48958333333333337
+m5.large,0.096,RI standard,3yr,No Upfront,0.041,0.0,0.041,0.5729166666666667
+m5.large,0.096,RI convertible,3yr,Partial Upfront,0.023,592.0,0.04552663622526636,0.5257642059868087
+m5.large,0.096,RI standard,3yr,Partial Upfront,0.019,505.0,0.038216133942161334,0.6019152714358195
+m5.large,0.096,Compute Savings Plan,1yr,All Upfront,0.066,,0.066,0.3125
+m5.large,0.096,Compute Savings Plan,1yr,No Upfront,0.071,,0.071,0.26041666666666674
+m5.large,0.096,Compute Savings Plan,1yr,Partial Upfront,0.067,,0.067,0.30208333333333326
+m5.large,0.096,Compute Savings Plan,3yr,All Upfront,0.044,,0.044,0.5416666666666667
+m5.large,0.096,Compute Savings Plan,3yr,No Upfront,0.049,,0.049,0.48958333333333337
+m5.large,0.096,Compute Savings Plan,3yr,Partial Upfront,0.045,,0.045,0.53125
+m5.large,0.096,EC2 Instance Savings Plan,1yr,All Upfront,0.056,,0.056,0.41666666666666663
+m5.large,0.096,EC2 Instance Savings Plan,1yr,No Upfront,0.06,,0.06,0.375
+m5.large,0.096,EC2 Instance Savings Plan,1yr,Partial Upfront,0.058,,0.058,0.39583333333333337
+m5.large,0.096,EC2 Instance Savings Plan,3yr,All Upfront,0.036,,0.036,0.625
+m5.large,0.096,EC2 Instance Savings Plan,3yr,No Upfront,0.041,,0.041,0.5729166666666667
+m5.large,0.096,EC2 Instance Savings Plan,3yr,Partial Upfront,0.038,,0.038,0.6041666666666667
+m6i.large,0.096,RI convertible,1yr,All Upfront,0.0,577.0,0.0658675799086758,0.3138793759512938
+m6i.large,0.096,RI standard,1yr,All Upfront,0.0,519.0,0.05924657534246575,0.38284817351598177
+m6i.large,0.096,RI convertible,1yr,No Upfront,0.07053,0.0,0.07053,0.26531250000000006
+m6i.large,0.096,RI standard,1yr,No Upfront,0.0635,0.0,0.0635,0.33854166666666663
+m6i.large,0.096,RI convertible,1yr,Partial Upfront,0.03359,294.0,0.06715164383561645,0.300503710045662
+m6i.large,0.096,RI standard,1yr,Partial Upfront,0.03024,265.0,0.06049114155251141,0.36988394216133946
+m6i.large,0.096,RI convertible,3yr,All Upfront,0.0,1161.0,0.04417808219178082,0.5398116438356164
+m6i.large,0.096,RI standard,3yr,All Upfront,0.0,996.0,0.03789954337899543,0.6052130898021308
+m6i.large,0.096,RI convertible,3yr,No Upfront,0.04869,0.0,0.04869,0.4928125
+m6i.large,0.096,RI standard,3yr,No Upfront,0.04355,0.0,0.04355,0.5463541666666667
+m6i.large,0.096,RI convertible,3yr,Partial Upfront,0.02254,592.0,0.04506663622526637,0.5305558726534754
+m6i.large,0.096,RI standard,3yr,Partial Upfront,0.02016,530.0,0.04032742770167427,0.5799226281075597
+m6i.large,0.096,Compute Savings Plan,1yr,All Upfront,0.06583,,0.06583,0.3142708333333334
+m6i.large,0.096,Compute Savings Plan,1yr,No Upfront,0.07053,,0.07053,0.26531250000000006
+m6i.large,0.096,Compute Savings Plan,1yr,Partial Upfront,0.06717,,0.06717,0.3003125000000001
+m6i.large,0.096,Compute Savings Plan,3yr,All Upfront,0.04418,,0.04418,0.5397916666666667
+m6i.large,0.096,Compute Savings Plan,3yr,No Upfront,0.04869,,0.04869,0.4928125
+m6i.large,0.096,Compute Savings Plan,3yr,Partial Upfront,0.04508,,0.04508,0.5304166666666666
+m6i.large,0.096,EC2 Instance Savings Plan,1yr,All Upfront,0.05927,,0.05927,0.38260416666666663
+m6i.large,0.096,EC2 Instance Savings Plan,1yr,No Upfront,0.0635,,0.0635,0.33854166666666663
+m6i.large,0.096,EC2 Instance Savings Plan,1yr,Partial Upfront,0.06048,,0.06048,0.37
+m6i.large,0.096,EC2 Instance Savings Plan,3yr,All Upfront,0.0379,,0.0379,0.6052083333333333
+m6i.large,0.096,EC2 Instance Savings Plan,3yr,No Upfront,0.04355,,0.04355,0.5463541666666667
+m6i.large,0.096,EC2 Instance Savings Plan,3yr,Partial Upfront,0.04032,,0.04032,0.5800000000000001
+m7i.large,0.1008,RI convertible,1yr,All Upfront,0.0,605.0,0.06906392694063927,0.3148419946365152
+m7i.large,0.1008,RI standard,1yr,All Upfront,0.0,545.0,0.062214611872146115,0.3827915488874394
+m7i.large,0.1008,RI convertible,1yr,No Upfront,0.07406,0.0,0.07406,0.2652777777777777
+m7i.large,0.1008,RI standard,1yr,No Upfront,0.06668,0.0,0.06668,0.3384920634920635
+m7i.large,0.1008,RI convertible,1yr,Partial Upfront,0.03526,309.0,0.07053397260273972,0.3002582083061536
+m7i.large,0.1008,RI standard,1yr,Partial Upfront,0.03175,278.0,0.06348515981735159,0.37018690657389297
+m7i.large,0.1008,RI convertible,3yr,All Upfront,0.0,1219.0,0.04638508371385084,0.5398305187117972
+m7i.large,0.1008,RI standard,3yr,All Upfront,0.0,1046.0,0.03980213089802131,0.6051375902974077
+m7i.large,0.1008,RI convertible,3yr,No Upfront,0.05112,0.0,0.05112,0.4928571428571429
+m7i.large,0.1008,RI standard,3yr,No Upfront,0.04572,0.0,0.04572,0.5464285714285715
+m7i.large,0.1008,RI convertible,3yr,Partial Upfront,0.02367,622.0,0.047338188736681885,0.530375111739267
+m7i.large,0.1008,RI standard,3yr,Partial Upfront,0.02117,556.0,0.042326773211567734,0.5800915355995264
+m7i.large,0.1008,Compute Savings Plan,1yr,All Upfront,0.06912,,0.06912,0.3142857142857143
+m7i.large,0.1008,Compute Savings Plan,1yr,No Upfront,0.07406,,0.07406,0.2652777777777777
+m7i.large,0.1008,Compute Savings Plan,1yr,Partial Upfront,0.07053,,0.07053,0.3002976190476191
+m7i.large,0.1008,Compute Savings Plan,3yr,All Upfront,0.04639,,0.04639,0.539781746031746
+m7i.large,0.1008,Compute Savings Plan,3yr,No Upfront,0.05112,,0.05112,0.4928571428571429
+m7i.large,0.1008,Compute Savings Plan,3yr,Partial Upfront,0.04733,,0.04733,0.5304563492063492
+m7i.large,0.1008,EC2 Instance Savings Plan,1yr,All Upfront,0.06223,,0.06223,0.38263888888888886
+m7i.large,0.1008,EC2 Instance Savings Plan,1yr,No Upfront,0.06668,,0.06668,0.3384920634920635
+m7i.large,0.1008,EC2 Instance Savings Plan,1yr,Partial Upfront,0.0635,,0.0635,0.37003968253968256
+m7i.large,0.1008,EC2 Instance Savings Plan,3yr,All Upfront,0.0398,,0.0398,0.6051587301587301
+m7i.large,0.1008,EC2 Instance Savings Plan,3yr,No Upfront,0.04572,,0.04572,0.5464285714285715
+m7i.large,0.1008,EC2 Instance Savings Plan,3yr,Partial Upfront,0.04234,,0.04234,0.5799603174603174
+c6i.large,0.085,RI convertible,1yr,All Upfront,0.0,502.0,0.05730593607305936,0.325812516787537
+c6i.large,0.085,RI standard,1yr,All Upfront,0.0,460.0,0.05251141552511415,0.38221864088101
+c6i.large,0.085,RI convertible,1yr,No Upfront,0.06142,0.0,0.06142,0.27741176470588236
+c6i.large,0.085,RI standard,1yr,No Upfront,0.05623,0.0,0.05623,0.3384705882352942
+c6i.large,0.085,RI convertible,1yr,Partial Upfront,0.02925,256.0,0.058473744292237444,0.31207359656191247
+c6i.large,0.085,RI standard,1yr,Partial Upfront,0.02678,235.0,0.053606484018264844,0.36933548213806067
+c6i.large,0.085,RI convertible,3yr,All Upfront,0.0,979.0,0.03725266362252663,0.5617333691467455
+c6i.large,0.085,RI standard,3yr,All Upfront,0.0,856.0,0.03257229832572298,0.616796490285612
+c6i.large,0.085,RI convertible,3yr,No Upfront,0.04104,0.0,0.04104,0.5171764705882353
+c6i.large,0.085,RI standard,3yr,No Upfront,0.03742,0.0,0.03742,0.5597647058823529
+c6i.large,0.085,RI convertible,3yr,Partial Upfront,0.019,499.0,0.037987823439878235,0.5530844301190796
+c6i.large,0.085,RI standard,3yr,Partial Upfront,0.01732,455.0,0.03463354642313546,0.5925465126689946
+c6i.large,0.085,Compute Savings Plan,1yr,All Upfront,0.05733,,0.05733,0.32552941176470596
+c6i.large,0.085,Compute Savings Plan,1yr,No Upfront,0.06142,,0.06142,0.27741176470588236
+c6i.large,0.085,Compute Savings Plan,1yr,Partial Upfront,0.0585,,0.0585,0.31176470588235294
+c6i.large,0.085,Compute Savings Plan,3yr,All Upfront,0.03724,,0.03724,0.5618823529411765
+c6i.large,0.085,Compute Savings Plan,3yr,No Upfront,0.04104,,0.04104,0.5171764705882353
+c6i.large,0.085,Compute Savings Plan,3yr,Partial Upfront,0.038,,0.038,0.5529411764705883
+c6i.large,0.085,EC2 Instance Savings Plan,1yr,All Upfront,0.05248,,0.05248,0.3825882352941177
+c6i.large,0.085,EC2 Instance Savings Plan,1yr,No Upfront,0.05623,,0.05623,0.3384705882352942
+c6i.large,0.085,EC2 Instance Savings Plan,1yr,Partial Upfront,0.05355,,0.05355,0.37
+c6i.large,0.085,EC2 Instance Savings Plan,3yr,All Upfront,0.03257,,0.03257,0.6168235294117648
+c6i.large,0.085,EC2 Instance Savings Plan,3yr,No Upfront,0.03742,,0.03742,0.5597647058823529
+c6i.large,0.085,EC2 Instance Savings Plan,3yr,Partial Upfront,0.03465,,0.03465,0.5923529411764706
+r6i.large,0.126,RI convertible,1yr,All Upfront,0.0,746.0,0.08515981735159818,0.3241284337174748
+r6i.large,0.126,RI standard,1yr,All Upfront,0.0,681.0,0.07773972602739726,0.38301804740160905
+r6i.large,0.126,RI convertible,1yr,No Upfront,0.09129,0.0,0.09129,0.27547619047619054
+r6i.large,0.126,RI standard,1yr,No Upfront,0.08335,0.0,0.08335,0.3384920634920635
+r6i.large,0.126,RI convertible,1yr,Partial Upfront,0.04347,381.0,0.08696315068493152,0.3098162644053054
+r6i.large,0.126,RI standard,1yr,Partial Upfront,0.03969,348.0,0.07941602739726028,0.36971406827571207
+r6i.large,0.126,RI convertible,3yr,All Upfront,0.0,1567.0,0.05962709284627093,0.5267691043946752
+r6i.large,0.126,RI standard,3yr,All Upfront,0.0,1307.0,0.04973363774733638,0.6052885893068541
+r6i.large,0.126,RI convertible,3yr,No Upfront,0.06573,0.0,0.06573,0.4783333333333334
+r6i.large,0.126,RI standard,3yr,No Upfront,0.05715,0.0,0.05715,0.5464285714285715
+r6i.large,0.126,RI convertible,3yr,Partial Upfront,0.03043,800.0,0.060871400304414,0.5168936483776667
+r6i.large,0.126,RI standard,3yr,Partial Upfront,0.02646,695.0,0.05290596651445967,0.5801113768693678
+r6i.large,0.126,Compute Savings Plan,1yr,All Upfront,0.0852,,0.0852,0.3238095238095239
+r6i.large,0.126,Compute Savings Plan,1yr,No Upfront,0.09129,,0.09129,0.27547619047619054
+r6i.large,0.126,Compute Savings Plan,1yr,Partial Upfront,0.08694,,0.08694,0.30999999999999994
+r6i.large,0.126,Compute Savings Plan,3yr,All Upfront,0.05964,,0.05964,0.5266666666666666
+r6i.large,0.126,Compute Savings Plan,3yr,No Upfront,0.06573,,0.06573,0.4783333333333334
+r6i.large,0.126,Compute Savings Plan,3yr,Partial Upfront,0.06086,,0.06086,0.516984126984127
+r6i.large,0.126,EC2 Instance Savings Plan,1yr,All Upfront,0.07779,,0.07779,0.38261904761904764
+r6i.large,0.126,EC2 Instance Savings Plan,1yr,No Upfront,0.08335,,0.08335,0.3384920634920635
+r6i.large,0.126,EC2 Instance Savings Plan,1yr,Partial Upfront,0.07938,,0.07938,0.37
+r6i.large,0.126,EC2 Instance Savings Plan,3yr,All Upfront,0.04974,,0.04974,0.6052380952380952
+r6i.large,0.126,EC2 Instance Savings Plan,3yr,No Upfront,0.05715,,0.05715,0.5464285714285715
+r6i.large,0.126,EC2 Instance Savings Plan,3yr,Partial Upfront,0.05292,,0.05292,0.5800000000000001
+m6g.large,0.077,RI convertible,1yr,All Upfront,0.0,464.0,0.052968036529680365,0.31210342169246275
+m6g.large,0.077,RI standard,1yr,All Upfront,0.0,395.0,0.04509132420091324,0.41439838700112674
+m6g.large,0.077,RI convertible,1yr,No Upfront,0.0567,0.0,0.0567,0.26363636363636367
+m6g.large,0.077,RI standard,1yr,No Upfront,0.0483,0.0,0.0483,0.3727272727272727
+m6g.large,0.077,RI convertible,1yr,Partial Upfront,0.027,236.0,0.05394063926940639,0.2994722172804365
+m6g.large,0.077,RI standard,1yr,Partial Upfront,0.023,201.0,0.04594520547945205,0.403309019747376
+m6g.large,0.077,RI convertible,3yr,All Upfront,0.0,953.0,0.03626331811263318,0.5290478167190495
+m6g.large,0.077,RI standard,3yr,All Upfront,0.0,766.0,0.029147640791476408,0.6214592105003064
+m6g.large,0.077,RI convertible,3yr,No Upfront,0.04,0.0,0.04,0.48051948051948046
+m6g.large,0.077,RI standard,3yr,No Upfront,0.0335,0.0,0.0335,0.5649350649350648
+m6g.large,0.077,RI convertible,3yr,Partial Upfront,0.0185,486.0,0.0369931506849315,0.5195694716242663
+m6g.large,0.077,RI standard,3yr,Partial Upfront,0.0155,407.0,0.030987062404870626,0.5975706181185633
+m6g.large,0.077,Compute Savings Plan,1yr,All Upfront,0.0529,,0.0529,0.3129870129870129
+m6g.large,0.077,Compute Savings Plan,1yr,No Upfront,0.0567,,0.0567,0.26363636363636367
+m6g.large,0.077,Compute Savings Plan,1yr,Partial Upfront,0.054,,0.054,0.2987012987012987
+m6g.large,0.077,Compute Savings Plan,3yr,All Upfront,0.0363,,0.0363,0.5285714285714286
+m6g.large,0.077,Compute Savings Plan,3yr,No Upfront,0.04,,0.04,0.48051948051948046
+m6g.large,0.077,Compute Savings Plan,3yr,Partial Upfront,0.037,,0.037,0.5194805194805194
+m6g.large,0.077,EC2 Instance Savings Plan,1yr,All Upfront,0.0451,,0.0451,0.41428571428571426
+m6g.large,0.077,EC2 Instance Savings Plan,1yr,No Upfront,0.0483,,0.0483,0.3727272727272727
+m6g.large,0.077,EC2 Instance Savings Plan,1yr,Partial Upfront,0.046,,0.046,0.4025974025974026
+m6g.large,0.077,EC2 Instance Savings Plan,3yr,All Upfront,0.0291,,0.0291,0.622077922077922
+m6g.large,0.077,EC2 Instance Savings Plan,3yr,No Upfront,0.0335,,0.0335,0.5649350649350648
+m6g.large,0.077,EC2 Instance Savings Plan,3yr,Partial Upfront,0.031,,0.031,0.5974025974025974
+m7g.large,0.0816,RI convertible,1yr,All Upfront,0.0,490.0,0.05593607305936073,0.3145089085862657
+m7g.large,0.0816,RI standard,1yr,All Upfront,0.0,441.0,0.05034246575342466,0.38305801772763903
+m7g.large,0.0816,RI convertible,1yr,No Upfront,0.0599,0.0,0.0599,0.26593137254901966
+m7g.large,0.0816,RI standard,1yr,No Upfront,0.054,0.0,0.054,0.3382352941176471
+m7g.large,0.0816,RI convertible,1yr,Partial Upfront,0.0285,250.0,0.057038812785388124,0.3009949413555377
+m7g.large,0.0816,RI standard,1yr,Partial Upfront,0.0257,225.0,0.051384931506849314,0.3702827021219447
+m7g.large,0.0816,RI convertible,3yr,All Upfront,0.0,987.0,0.03755707762557078,0.539741695765064
+m7g.large,0.0816,RI standard,3yr,All Upfront,0.0,847.0,0.03222983257229833,0.6050265616139912
+m7g.large,0.0816,RI convertible,3yr,No Upfront,0.0414,0.0,0.0414,0.49264705882352944
+m7g.large,0.0816,RI standard,3yr,No Upfront,0.037,0.0,0.037,0.5465686274509804
+m7g.large,0.0816,RI convertible,3yr,Partial Upfront,0.0192,503.0,0.0383400304414003,0.5301466857671532
+m7g.large,0.0816,RI standard,3yr,Partial Upfront,0.0171,450.0,0.03422328767123288,0.5805969648133226
+m7g.large,0.0816,Compute Savings Plan,1yr,All Upfront,0.056,,0.056,0.3137254901960784
+m7g.large,0.0816,Compute Savings Plan,1yr,No Upfront,0.0599,,0.0599,0.26593137254901966
+m7g.large,0.0816,Compute Savings Plan,1yr,Partial Upfront,0.0571,,0.0571,0.30024509803921573
+m7g.large,0.0816,Compute Savings Plan,3yr,All Upfront,0.0376,,0.0376,0.5392156862745099
+m7g.large,0.0816,Compute Savings Plan,3yr,No Upfront,0.0414,,0.0414,0.49264705882352944
+m7g.large,0.0816,Compute Savings Plan,3yr,Partial Upfront,0.0383,,0.0383,0.5306372549019608
+m7g.large,0.0816,EC2 Instance Savings Plan,1yr,All Upfront,0.0504,,0.0504,0.3823529411764707
+m7g.large,0.0816,EC2 Instance Savings Plan,1yr,No Upfront,0.054,,0.054,0.3382352941176471
+m7g.large,0.0816,EC2 Instance Savings Plan,1yr,Partial Upfront,0.0514,,0.0514,0.3700980392156863
+m7g.large,0.0816,EC2 Instance Savings Plan,3yr,All Upfront,0.0322,,0.0322,0.6053921568627452
+m7g.large,0.0816,EC2 Instance Savings Plan,3yr,No Upfront,0.037,,0.037,0.5465686274509804
+m7g.large,0.0816,EC2 Instance Savings Plan,3yr,Partial Upfront,0.0343,,0.0343,0.5796568627450981
+t3.medium,0.0416,RI convertible,1yr,All Upfront,0.0,245.0,0.027968036529680364,0.3276914295749912
+t3.medium,0.0416,RI standard,1yr,All Upfront,0.0,213.0,0.024315068493150686,0.4155031612223392
+t3.medium,0.0416,RI convertible,1yr,No Upfront,0.03,0.0,0.03,0.27884615384615385
+t3.medium,0.0416,RI standard,1yr,No Upfront,0.0261,0.0,0.0261,0.37259615384615374
+t3.medium,0.0416,RI convertible,1yr,Partial Upfront,0.0143,125.0,0.028569406392694063,0.3132354232525465
+t3.medium,0.0416,RI standard,1yr,Partial Upfront,0.0124,109.0,0.024842922374429224,0.40281436599929743
+t3.medium,0.0416,RI convertible,3yr,All Upfront,0.0,492.0,0.01872146118721461,0.5499648753073411
+t3.medium,0.0416,RI standard,3yr,All Upfront,0.0,411.0,0.015639269406392695,0.624056023884791
+t3.medium,0.0416,RI convertible,3yr,No Upfront,0.0206,0.0,0.0206,0.5048076923076923
+t3.medium,0.0416,RI standard,3yr,No Upfront,0.018,0.0,0.018,0.5673076923076923
+t3.medium,0.0416,RI convertible,3yr,Partial Upfront,0.0096,251.0,0.019150989345509892,0.5396396791944738
+t3.medium,0.0416,RI standard,3yr,Partial Upfront,0.0083,219.0,0.016633333333333333,0.6001602564102564
+t3.medium,0.0416,Compute Savings Plan,1yr,All Upfront,0.028,,0.028,0.32692307692307687
+t3.medium,0.0416,Compute Savings Plan,1yr,No Upfront,0.03,,0.03,0.27884615384615385
+t3.medium,0.0416,Compute Savings Plan,1yr,Partial Upfront,0.0286,,0.0286,0.3125
+t3.medium,0.0416,Compute Savings Plan,3yr,All Upfront,0.0187,,0.0187,0.5504807692307692
+t3.medium,0.0416,Compute Savings Plan,3yr,No Upfront,0.0206,,0.0206,0.5048076923076923
+t3.medium,0.0416,Compute Savings Plan,3yr,Partial Upfront,0.0191,,0.0191,0.5408653846153846
+t3.medium,0.0416,EC2 Instance Savings Plan,1yr,All Upfront,0.0243,,0.0243,0.4158653846153846
+t3.medium,0.0416,EC2 Instance Savings Plan,1yr,No Upfront,0.0261,,0.0261,0.37259615384615374
+t3.medium,0.0416,EC2 Instance Savings Plan,1yr,Partial Upfront,0.0248,,0.0248,0.40384615384615385
+t3.medium,0.0416,EC2 Instance Savings Plan,3yr,All Upfront,0.0156,,0.0156,0.625
+t3.medium,0.0416,EC2 Instance Savings Plan,3yr,No Upfront,0.018,,0.018,0.5673076923076923
+t3.medium,0.0416,EC2 Instance Savings Plan,3yr,Partial Upfront,0.0166,,0.0166,0.6009615384615384

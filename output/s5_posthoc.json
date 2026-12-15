@@ -1,0 +1,33 @@
+{
+  "label": "post hoc, not in the plan",
+  "flat_profile_sigma_1y_threshold": 0.8303844477038121,
+  "never_idle_n": 5173,
+  "never_idle_spearman_logsize_cv": [
+    0.3585811074850967,
+    8.865626501135648e-157
+  ],
+  "never_idle_median_cv_by_size_decile": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0088,
+    0.0127,
+    0.0322
+  ],
+  "never_idle_share_flat_by_size_decile": [
+    0.888,
+    0.696,
+    0.716,
+    0.594,
+    0.542,
+    0.509,
+    0.445,
+    0.416,
+    0.35,
+    0.081
+  ]
+}

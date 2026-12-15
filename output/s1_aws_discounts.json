@@ -1,0 +1,213 @@
+{
+  "source": {
+    "ec2": "ec2_us-east-1_20261211174825.csv.gz",
+    "savings_plan": "computesp_us-east-1_20261211024853.csv.gz"
+  },
+  "n_rows": 192,
+  "on_demand_per_hour": {
+    "m5.large": 0.096,
+    "m6i.large": 0.096,
+    "m7i.large": 0.1008,
+    "c6i.large": 0.085,
+    "r6i.large": 0.126,
+    "m6g.large": 0.077,
+    "m7g.large": 0.0816,
+    "t3.medium": 0.0416
+  },
+  "d_1y": 0.26562193627450986,
+  "d_3y": 0.4927297794117647,
+  "range_by_product": [
+    {
+      "product": "Compute Savings Plan",
+      "term": "1yr",
+      "purchase_option": "All Upfront",
+      "min": 0.3125,
+      "median": 0.3143,
+      "max": 0.3269
+    },
+    {
+      "product": "Compute Savings Plan",
+      "term": "1yr",
+      "purchase_option": "No Upfront",
+      "min": 0.2604,
+      "median": 0.2656,
+      "max": 0.2788
+    },
+    {
+      "product": "Compute Savings Plan",
+      "term": "1yr",
+      "purchase_option": "Partial Upfront",
+      "min": 0.2987,
+      "median": 0.3012,
+      "max": 0.3125
+    },
+    {
+      "product": "Compute Savings Plan",
+      "term": "3yr",
+      "purchase_option": "All Upfront",
+      "min": 0.5267,
+      "median": 0.5398,
+      "max": 0.5619
+    },
+    {
+      "product": "Compute Savings Plan",
+      "term": "3yr",
+      "purchase_option": "No Upfront",
+      "min": 0.4783,
+      "median": 0.4927,
+      "max": 0.5172
+    },
+    {
+      "product": "Compute Savings Plan",
+      "term": "3yr",
+      "purchase_option": "Partial Upfront",
+      "min": 0.517,
+      "median": 0.5305,
+      "max": 0.5529
+    },
+    {
+      "product": "EC2 Instance Savings Plan",
+      "term": "1yr",
+      "purchase_option": "All Upfront",
+      "min": 0.3824,
+      "median": 0.3826,
+      "max": 0.4167
+    },
+    {
+      "product": "EC2 Instance Savings Plan",
+      "term": "1yr",
+      "purchase_option": "No Upfront",
+      "min": 0.3382,
+      "median": 0.3385,
+      "max": 0.375
+    },
+    {
+      "product": "EC2 Instance Savings Plan",
+      "term": "1yr",
+      "purchase_option": "Partial Upfront",
+      "min": 0.37,
+      "median": 0.3701,
+      "max": 0.4038
+    },
+    {
+      "product": "EC2 Instance Savings Plan",
+      "term": "3yr",
+      "purchase_option": "All Upfront",
+      "min": 0.6052,
+      "median": 0.6111,
+      "max": 0.625
+    },
+    {
+      "product": "EC2 Instance Savings Plan",
+      "term": "3yr",
+      "purchase_option": "No Upfront",
+      "min": 0.5464,
+      "median": 0.5532,
+      "max": 0.5729
+    },
+    {
+      "product": "EC2 Instance Savings Plan",
+      "term": "3yr",
+      "purchase_option": "Partial Upfront",
+      "min": 0.5797,
+      "median": 0.5862,
+      "max": 0.6042
+    },
+    {
+      "product": "RI convertible",
+      "term": "1yr",
+      "purchase_option": "All Upfront",
+      "min": 0.3121,
+      "median": 0.3147,
+      "max": 0.3277
+    },
+    {
+      "product": "RI convertible",
+      "term": "1yr",
+      "purchase_option": "No Upfront",
+      "min": 0.2604,
+      "median": 0.2656,
+      "max": 0.2788
+    },
+    {
+      "product": "RI convertible",
+      "term": "1yr",
+      "purchase_option": "Partial Upfront",
+      "min": 0.2962,
+      "median": 0.3007,
+      "max": 0.3132
+    },
+    {
+      "product": "RI convertible",
+      "term": "3yr",
+      "purchase_option": "All Upfront",
+      "min": 0.5268,
+      "median": 0.5398,
+      "max": 0.5617
+    },
+    {
+      "product": "RI convertible",
+      "term": "3yr",
+      "purchase_option": "No Upfront",
+      "min": 0.4783,
+      "median": 0.4927,
+      "max": 0.5172
+    },
+    {
+      "product": "RI convertible",
+      "term": "3yr",
+      "purchase_option": "Partial Upfront",
+      "min": 0.5169,
+      "median": 0.5303,
+      "max": 0.5531
+    },
+    {
+      "product": "RI standard",
+      "term": "1yr",
+      "purchase_option": "All Upfront",
+      "min": 0.3822,
+      "median": 0.383,
+      "max": 0.4155
+    },
+    {
+      "product": "RI standard",
+      "term": "1yr",
+      "purchase_option": "No Upfront",
+      "min": 0.3382,
+      "median": 0.3385,
+      "max": 0.375
+    },
+    {
+      "product": "RI standard",
+      "term": "1yr",
+      "purchase_option": "Partial Upfront",
+      "min": 0.3693,
+      "median": 0.3702,
+      "max": 0.4033
+    },
+    {
+      "product": "RI standard",
+      "term": "3yr",
+      "purchase_option": "All Upfront",
+      "min": 0.605,
+      "median": 0.611,
+      "max": 0.6241
+    },
+    {
+      "product": "RI standard",
+      "term": "3yr",
+      "purchase_option": "No Upfront",
+      "min": 0.5464,
+      "median": 0.5532,
+      "max": 0.5729
+    },
+    {
+      "product": "RI standard",
+      "term": "3yr",
+      "purchase_option": "Partial Upfront",
+      "min": 0.5799,
+      "median": 0.5866,
+      "max": 0.6019
+    }
+  ]
+}

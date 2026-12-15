@@ -1,0 +1,29 @@
+Azure V2 vmtable rows: 2695548 columns: 11
+missing values per column: {'vm_id': 0, 'sub_id': 0, 'dep_id': 0, 'created': 0, 'deleted': 0, 'max_cpu': 0, 'avg_cpu': 0, 'p95_max_cpu': 0, 'category': 0, 'cores': 0, 'memory': 0}
+unique subscriptions: 6687  unique VMs: 2695548  unique deployments: 33205
+created: min 0 max 2591400 share multiple of 300: 1.0000
+deleted: min 0 max 2591400 share multiple of 300: 1.0000
+share created == 0: 0.0843  share created < 0: 0.0
+share deleted >= 30 days (2,592,000 s): 0.0  share deleted <= created: 0.053592
+core bucket counts: {'2': 1586588, '24': 80501, '4': 823893, '8': 193643, '>24': 10923}
+memory bucket counts: {'2': 326044, '32': 846387, '4': 413201, '64': 84061, '8': 1014932, '>64': 10923}
+category counts: {'Unknown': 2457455, 'Delay-insensitive': 159615, 'Interactive': 78478}
+column dtypes: {'vm_id': 'object', 'sub_id': 'object', 'dep_id': 'object', 'created': 'int64', 'deleted': 'int64', 'max_cpu': 'float64', 'avg_cpu': 'float64', 'p95_max_cpu': 'float64', 'category': 'object', 'cores': 'object', 'memory': 'object'}
+subscriptions table rows: 6687  ids also in vmtable: 1.0
+subscriptions first_vm_created min/max: 0 2561100
+
+ec2_us-east-1_20261211174825.csv.gz: 394405 lines
+   "FormatVersion","v1.0"
+   "Disclaimer","This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/"
+   "Publication Date","2026-12-11T17:48:25Z"
+   "Version","20261211174825"
+   "OfferCode","AmazonEC2"
+   "SKU","OfferTermCode","RateCode","TermType","PriceDescription","EffectiveDate","StartingRange","EndingRange","Unit","PricePerUnit","Currency","RelatedTo","LeaseContractLength","PurchaseOption","OfferingClass","Product Family","serviceCode","Location","Location Type","Instance Type","Current Generation","Instance Family","vCPU","Physical Processor","Clock Speed","Memory","Storage","Network Performa
+
+computesp_us-east-1_20261211024853.csv.gz: 892308 lines
+   FormatVersion,v1.0
+   Disclaimer,This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/
+   Publication Date,2026-12-11T02:48:53Z
+   Version,20261211024853
+   OfferCode,AmazonComputeSavingsPlan
+   SKU,RateCode,Unit,EffectiveDate,DiscountedRate,Currency,DiscountedSKU,DiscountedServiceCode,DiscountedUsageType,DiscountedOperation,PurchaseOption,LeaseContractLength,LeaseContractLengthUnit,ServiceCode,UsageType,Operation,Description,Instance Family,Location,Location Type,Granularity,Product Family,DiscountedRegionCode,DiscountedInstanceType

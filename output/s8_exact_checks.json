@@ -1,0 +1,216 @@
+{
+  "panel": {
+    "active": 6284,
+    "flat_exact": 2709,
+    "flat_exact_usage_share": 0.13416151271479776,
+    "d_1y": {
+      "full_exact": 3286,
+      "full_approx": 3295,
+      "approx_but_not_exact": 9,
+      "full_exact_below_half_d": 31,
+      "own": {
+        "n": 5570,
+        "losing": 293,
+        "losing_zero_usage": 43,
+        "median_denominator_n": 250,
+        "median_excess_over_on_demand": 0.2799846699228668
+      },
+      "fixed": {
+        "n": 5570,
+        "losing": 293,
+        "losing_zero_usage": 43,
+        "median_denominator_n": 250,
+        "median_excess_over_on_demand": 0.2799846699228668
+      },
+      "paired_losers": {
+        "n": 180,
+        "losing": 180,
+        "losing_zero_usage": 43,
+        "median_denominator_n": 137,
+        "median_excess_over_on_demand": 1.23267515774835
+      }
+    },
+    "d_3y": {
+      "full_exact": 3524,
+      "full_approx": 3535,
+      "approx_but_not_exact": 11,
+      "full_exact_below_half_d": 50,
+      "own": {
+        "n": 5668,
+        "losing": 251,
+        "losing_zero_usage": 70,
+        "median_denominator_n": 181,
+        "median_excess_over_on_demand": 0.6104268853120518
+      },
+      "fixed": {
+        "n": 5570,
+        "losing": 200,
+        "losing_zero_usage": 43,
+        "median_denominator_n": 157,
+        "median_excess_over_on_demand": 0.6104268853120518
+      },
+      "paired_losers": {
+        "n": 180,
+        "losing": 180,
+        "losing_zero_usage": 43,
+        "median_denominator_n": 137,
+        "median_excess_over_on_demand": 0.6332736250329731
+      }
+    },
+    "paired_share_loss_lower_at_d_3y": 0.7299270072992701,
+    "losing_only_at_d_1y": {
+      "n_positive_usage": 113,
+      "median_excess_over_on_demand_at_d_1y": 0.05558881335755247
+    },
+    "flat_reconciliation": {
+      "cv_equal_zero": 2709,
+      "cv_below_1e_6": 2709,
+      "exact_flat_with_cv_nonzero": 0,
+      "cv_zero_not_exact_flat": 0
+    }
+  },
+  "repricing_decomposition": {
+    "gain": 0.21687237612588836,
+    "repricing": 0.2112590663830364,
+    "resizing_and_entry": 0.005613309742851957,
+    "repricing_share": 0.974116990632345
+  },
+  "unused_share_of_committed_units": {
+    "d_1y": 0.008960370677163265,
+    "d_3y": 0.028476780873172958
+  },
+  "S2_sufficient_discount": [
+    {
+      "rival_discount": 0.2,
+      "switch_cost": 0.02,
+      "revenue_max_d_grid": 0.19,
+      "revenue_at_max_grid": 0.8308725023117465,
+      "sufficient_discount": 0.18367346938775514,
+      "below_grid_optimum": true,
+      "beats_grid_revenue": true,
+      "share_usage_staying_at_sufficient": 1.0,
+      "revenue_at_sufficient": 0.836630215974131
+    },
+    {
+      "rival_discount": 0.2,
+      "switch_cost": 0.05,
+      "revenue_max_d_grid": 0.16,
+      "revenue_at_max_grid": 0.8581045331184409,
+      "sufficient_discount": 0.15789473684210528,
+      "below_grid_optimum": true,
+      "beats_grid_revenue": true,
+      "share_usage_staying_at_sufficient": 1.0,
+      "revenue_at_sufficient": 0.8600081318392803
+    },
+    {
+      "rival_discount": 0.2,
+      "switch_cost": 0.1,
+      "revenue_max_d_grid": 0.11,
+      "revenue_at_max_grid": 0.90278571283294,
+      "sufficient_discount": 0.11111111111111112,
+      "below_grid_optimum": false,
+      "beats_grid_revenue": false,
+      "share_usage_staying_at_sufficient": 1.0,
+      "revenue_at_sufficient": 0.9020924705061157
+    },
+    {
+      "rival_discount": 0.3,
+      "switch_cost": 0.02,
+      "revenue_max_d_grid": 0.29,
+      "revenue_at_max_grid": 0.7385238487342259,
+      "sufficient_discount": 0.2857142857142857,
+      "below_grid_optimum": true,
+      "beats_grid_revenue": true,
+      "share_usage_staying_at_sufficient": 1.0,
+      "revenue_at_sufficient": 0.7425254175431256
+    },
+    {
+      "rival_discount": 0.3,
+      "switch_cost": 0.05,
+      "revenue_max_d_grid": 0.26,
+      "revenue_at_max_grid": 0.7618667071348976,
+      "sufficient_discount": 0.2631578947368421,
+      "below_grid_optimum": false,
+      "beats_grid_revenue": true,
+      "share_usage_staying_at_sufficient": 1.0,
+      "revenue_at_sufficient": 0.7635413987418447
+    },
+    {
+      "rival_discount": 0.3,
+      "switch_cost": 0.1,
+      "revenue_max_d_grid": 0.21,
+      "revenue_at_max_grid": 0.8106734175885492,
+      "sufficient_discount": 0.2222222222222222,
+      "below_grid_optimum": false,
+      "beats_grid_revenue": false,
+      "share_usage_staying_at_sufficient": 1.0,
+      "revenue_at_sufficient": 0.8013946575127785
+    },
+    {
+      "rival_discount": 0.4,
+      "switch_cost": 0.02,
+      "revenue_max_d_grid": 0.39,
+      "revenue_at_max_grid": 0.6439522150957309,
+      "sufficient_discount": 0.3877551020408163,
+      "below_grid_optimum": true,
+      "beats_grid_revenue": true,
+      "share_usage_staying_at_sufficient": 1.0,
+      "revenue_at_sufficient": 0.6460935584104428
+    },
+    {
+      "rival_discount": 0.4,
+      "switch_cost": 0.05,
+      "revenue_max_d_grid": 0.36,
+      "revenue_at_max_grid": 0.6671168630578527,
+      "sufficient_discount": 0.368421052631579,
+      "below_grid_optimum": false,
+      "beats_grid_revenue": false,
+      "share_usage_staying_at_sufficient": 1.0,
+      "revenue_at_sufficient": 0.6645032438415992
+    },
+    {
+      "rival_discount": 0.4,
+      "switch_cost": 0.1,
+      "revenue_max_d_grid": 0.31,
+      "revenue_at_max_grid": 0.7110135565822482,
+      "sufficient_discount": 0.33333333333333337,
+      "below_grid_optimum": false,
+      "beats_grid_revenue": false,
+      "share_usage_staying_at_sufficient": 1.0,
+      "revenue_at_sufficient": 0.6977610833216601
+    },
+    {
+      "rival_discount": 0.5,
+      "switch_cost": 0.02,
+      "revenue_max_d_grid": 0.49,
+      "revenue_at_max_grid": 0.5470555446837867,
+      "sufficient_discount": 0.4897959183673469,
+      "below_grid_optimum": true,
+      "beats_grid_revenue": true,
+      "share_usage_staying_at_sufficient": 1.0,
+      "revenue_at_sufficient": 0.5472557455377691
+    },
+    {
+      "rival_discount": 0.5,
+      "switch_cost": 0.05,
+      "revenue_max_d_grid": 0.46,
+      "revenue_at_max_grid": 0.5643746584908265,
+      "sufficient_discount": 0.4736842105263158,
+      "below_grid_optimum": false,
+      "beats_grid_revenue": false,
+      "share_usage_staying_at_sufficient": 1.0,
+      "revenue_at_sufficient": 0.5630428090170112
+    },
+    {
+      "rival_discount": 0.5,
+      "switch_cost": 0.1,
+      "revenue_max_d_grid": 0.41,
+      "revenue_at_max_grid": 0.6065509528105477,
+      "sufficient_discount": 0.4444444444444445,
+      "below_grid_optimum": false,
+      "beats_grid_revenue": false,
+      "share_usage_staying_at_sufficient": 1.0,
+      "revenue_at_sufficient": 0.5915750271120663
+    }
+  ]
+}

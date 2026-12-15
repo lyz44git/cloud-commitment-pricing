@@ -1,0 +1,108 @@
+{
+  "label": "POST HOC, added on 2026-12-14; not in the plan",
+  "loss_groups_held_fixed": {
+    "tolerance": 1e-09,
+    "measure": "max(bill - on-demand bill, 0) / on-demand bill in the billing window, zero when the subscription saves; subscriptions with positive billing-window usage",
+    "losers_at_d_1y": {
+      "n": 250,
+      "median_at_d_1y": 0.2799846699228668,
+      "median_at_d_3y": 0.02470880721960826
+    },
+    "losers_at_d_3y": {
+      "n": 181,
+      "median_at_d_1y": 0.5786148604818598,
+      "median_at_d_3y": 0.6104268853120518
+    },
+    "losers_at_both": {
+      "n": 137,
+      "median_at_d_1y": 1.23267515774835,
+      "median_at_d_3y": 0.6332736250329731,
+      "n_including_zero_usage": 180,
+      "lose_less_at_d_3y": 100,
+      "lose_same_at_d_3y": 0,
+      "lose_more_at_d_3y": 37,
+      "same_commitment": 74,
+      "same_commitment_lose_less": 74,
+      "larger_commitment": 63,
+      "larger_commitment_lose_less": 26,
+      "median_change_in_relative_excess_pp": -45.697365170639344
+    },
+    "losing_only_at_d_1y": {
+      "n": 113,
+      "n_positive_usage": 113,
+      "median_at_d_1y": 0.05558881335755247
+    },
+    "losing_only_at_d_3y": {
+      "n": 71,
+      "n_positive_usage": 44,
+      "n_new_committers": 51,
+      "median_at_d_3y": 0.46752378110614434,
+      "share_of_total_overpayment_at_d_3y": 0.5836473921673508
+    },
+    "total_overpayment_share_of_on_demand_d_1y": 0.0075242644913472555,
+    "total_overpayment_share_of_on_demand_d_3y": 0.00743426323909299
+  },
+  "holdout_gap_change_d_1y_to_d_3y": [
+    {
+      "split": "days 1-15 -> 16-30 (planned split)",
+      "change_gap_pp": 0.5656695012487267,
+      "change_above_pp": 0.2072360666395061,
+      "change_below_pp": 0.3584334346092204,
+      "below_share_of_change": 0.6336446172508354
+    },
+    {
+      "split": "days 16-30 -> 1-15 (reversed)",
+      "change_gap_pp": 0.3807930927590739,
+      "change_above_pp": -0.20733791173054272,
+      "change_below_pp": 0.5881310044896164,
+      "below_share_of_change": 1.5444896865861069
+    },
+    {
+      "split": "days 1-7 -> 8-30",
+      "change_gap_pp": 0.17666889782200723,
+      "change_above_pp": -0.4256848030204041,
+      "change_below_pp": 0.6023537008424105,
+      "below_share_of_change": 3.409506190779986
+    }
+  ],
+  "repricing_both_orders": {
+    "gain": 0.21687237612588836,
+    "price_first": {
+      "price": 0.21125906638303646,
+      "quantity": 0.005613309742851902,
+      "price_share": 0.9741169906323452,
+      "quantity_resizing": 0.0050619491083737644,
+      "quantity_entry": 0.0005513606344781374
+    },
+    "quantity_first": {
+      "quantity": -0.006013637810980854,
+      "price": 0.22288601393686922,
+      "price_share": 1.0277289248100925
+    }
+  },
+  "S2_continuous": {
+    "n_positive_cost_cells": 12,
+    "sufficient_keeps_all_cells": 12,
+    "sufficient_below_grid_cells": 5,
+    "sufficient_beats_grid_revenue_cells": 6,
+    "sufficient_beats_grid_and_below_grid_cells": 5,
+    "zero_cost_cells_optimum_equals_rival": 4,
+    "positive_cost_gain_pp_min": 0.03889080127910116,
+    "positive_cost_gain_pp_max": 0.6327392412979527,
+    "positive_cost_usage_kept_min": 0.9789479684040218,
+    "positive_cost_n_leaving_max": 215,
+    "positive_cost_cells_one_marginal_subscription": 12,
+    "most_cells_sharing_one_marginal_subscription": 5,
+    "cells_rounded_revenue_below_grid": 1
+  },
+  "S1_common_path": {
+    "flat_threshold_original": 0.8303844477038119,
+    "flat_threshold_common_path": 1.573483431006183,
+    "flat_costs_at_sigma_1": {
+      "annual_renewal": 0.9480366964919332,
+      "original_three_year": 0.9599646117127801,
+      "common_path_three_year": 0.9195903931874293
+    },
+    "assumptions": "M_0 = 1, M_j = M_(j-1) exp(sigma Z_j - sigma^2/2), Z_j iid standard normal; one-year commitments set each year knowing M_(j-1); three-year commitment set once; years weighted equally, no discounting, fixed prices, no renewal cost; continuous integration"
+  }
+}

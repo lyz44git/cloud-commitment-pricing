@@ -1,0 +1,35 @@
+{
+  "n_vms": 2695548,
+  "n_subscriptions": 6687,
+  "core_hours_from_vm_table": 469439814.3333333,
+  "core_hours_from_panel": 469439814.3333336,
+  "usage_hour720_over_hour719": 0.8369705934840845,
+  "hours_used": 719,
+  "core_hours_719_hours": 468898901.9804138,
+  "subscriptions_with_positive_usage": 6687,
+  "subscriptions_active_days_1_15": 6284,
+  "median_mean_vcpu": 17.703523635864258,
+  "p90_mean_vcpu": 122.07230377197266,
+  "usage_share_top_decile": 0.7762141631748527,
+  "usage_share_top_1pct": 0.34101365308616316,
+  "idle_share_quantiles": {
+    "p10": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p90": 0.8665
+  },
+  "cv_quantiles": {
+    "p10": 0.0,
+    "p25": 0.0,
+    "p50": 0.018,
+    "p75": 0.3857,
+    "p90": 2.6886
+  },
+  "share_idle_zero": 0.7735905488260805,
+  "dominant_category_counts": {
+    "Delay-insensitive": 3793,
+    "Interactive": 1558,
+    "Unknown": 1336
+  }
+}

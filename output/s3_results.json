@@ -1,0 +1,501 @@
+{
+  "d_1y": 0.26562193627450986,
+  "d_3y": 0.4927297794117647,
+  "grid_points": {
+    "d_1y": 0.27,
+    "d_3y": 0.49
+  },
+  "n_subscriptions": 6687,
+  "hours": 719,
+  "P1_commit_iff_idle_below_d_mismatches": 0,
+  "P1_commit_rate_monotone_in_d": true,
+  "B_committers_vs_not": {
+    "d_1y": {
+      "commit": {
+        "n": 5488,
+        "median_cv": 0.00010714429,
+        "median_base_load_ratio": 1.0,
+        "median_idle_share": 0.0,
+        "median_mean_vcpu": 28.3373895
+      },
+      "no_commit": {
+        "n": 1199,
+        "median_cv": 3.339923,
+        "median_base_load_ratio": 0.0,
+        "median_idle_share": 0.9040333796940194,
+        "median_mean_vcpu": 0.3442281
+      }
+    },
+    "d_3y": {
+      "commit": {
+        "n": 5635,
+        "median_cv": 0.00031056826,
+        "median_base_load_ratio": 1.0,
+        "median_idle_share": 0.0,
+        "median_mean_vcpu": 27.182894
+      },
+      "no_commit": {
+        "n": 1052,
+        "median_cv": 4.3243206,
+        "median_base_load_ratio": 0.0,
+        "median_idle_share": 0.9401947148817804,
+        "median_mean_vcpu": 0.21476588
+      }
+    }
+  },
+  "P2_spearman_logsize_idle": [
+    -0.6190048700029644,
+    0.0
+  ],
+  "P2_spearman_logsize_cv": [
+    -0.28605184200561523,
+    4.069370769346702e-126
+  ],
+  "P2_spearman_logsize_base_load_ratio": [
+    0.28602219961598246,
+    4.3289424116527496e-126
+  ],
+  "P2_d_1y_spearman_decile_vs_commit_rate": 0.8936211492096949,
+  "P2_d_1y_spearman_decile_vs_coverage": 0.8787878787878788,
+  "P4_d_1y_top_decile_share_of_savings": 0.7721440085344242,
+  "P4_d_1y_top_decile_share_of_usage": 0.7762141631748527,
+  "P2_d_3y_spearman_decile_vs_commit_rate": 0.8666666666666665,
+  "P2_d_3y_spearman_decile_vs_coverage": 0.8787878787878788,
+  "P4_d_3y_top_decile_share_of_savings": 0.7735492050840356,
+  "P4_d_3y_top_decile_share_of_usage": 0.7762141631748527,
+  "P3_coverage_monotone_up": true,
+  "P3_utilization_monotone_down": true,
+  "P4_saving_share_monotone_up": true,
+  "P5_revenue_monotone_down": true,
+  "reference_outcomes_main": {
+    "d_1y": {
+      "commit_rate": 0.8206968745326754,
+      "commit_usage_share": 0.990684412323025,
+      "coverage": 0.9218796847663271,
+      "utilization": 0.9910396293228367,
+      "saving_share": 0.2387503750442219,
+      "saving_share_median_unweighted": 0.263134194937153,
+      "revenue_ratio": 0.7612496249557781,
+      "discount_on_covered": 0.24487146687976655,
+      "breakage_revenue": 0.0061210918355446755,
+      "breakage_over_discount": 0.024997162444206578
+    },
+    "d_3y": {
+      "commit_rate": 0.8426798265290862,
+      "commit_usage_share": 0.9963164963153374,
+      "coverage": 0.9534630542346643,
+      "utilization": 0.971523219126827,
+      "saving_share": 0.45562275117011025,
+      "saving_share_median_unweighted": 0.4895423294247546,
+      "revenue_ratio": 0.5443772488298897,
+      "discount_on_covered": 0.46979964039031363,
+      "breakage_revenue": 0.014176889220203274,
+      "breakage_over_discount": 0.030176458220412837
+    }
+  },
+  "by_dominant_category": [
+    {
+      "reference": "d_1y",
+      "category": "Delay-insensitive",
+      "n": 3793,
+      "commit_rate": 0.9438439230160822,
+      "coverage": 0.9499231997440521,
+      "saving_share": 0.24915936782387268
+    },
+    {
+      "reference": "d_1y",
+      "category": "Interactive",
+      "n": 1558,
+      "commit_rate": 0.9768934531450578,
+      "coverage": 0.9526288716139426,
+      "saving_share": 0.24432188117988854
+    },
+    {
+      "reference": "d_1y",
+      "category": "Unknown",
+      "n": 1336,
+      "commit_rate": 0.28892215568862273,
+      "coverage": 0.5718466056141531,
+      "saving_share": 0.12748882308158682
+    },
+    {
+      "reference": "d_3y",
+      "category": "Delay-insensitive",
+      "n": 3793,
+      "commit_rate": 0.9638808331136304,
+      "coverage": 0.9764589071142405,
+      "saving_share": 0.470564466141198
+    },
+    {
+      "reference": "d_3y",
+      "category": "Interactive",
+      "n": 1558,
+      "commit_rate": 0.9865211810012837,
+      "coverage": 0.9700136243645913,
+      "saving_share": 0.4667379706023646
+    },
+    {
+      "reference": "d_3y",
+      "category": "Unknown",
+      "n": 1336,
+      "commit_rate": 0.33083832335329344,
+      "coverage": 0.6941104073676224,
+      "saving_share": 0.2859521834530321
+    }
+  ],
+  "F_n_subscriptions": 6284,
+  "F_usage_ratio_days16_30_over_1_15": 1.0032978889520008,
+  "F_subscription_level_ratio_quantiles": {
+    "p10": 0.6012,
+    "p25": 0.9837,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p90": 1.1537
+  },
+  "F_share_with_zero_usage_days16_30": 0.05903882877148313,
+  "F_d_1y": {
+    "planned_saving_share": 0.2445497896338831,
+    "realized_saving_share": 0.22186385756558988,
+    "share_committers_losing": 0.0526032315978456,
+    "n_committers_losing": 293,
+    "loss_usage_share": 0.023629361095566476,
+    "planned_utilization": 0.9941784802171166,
+    "realized_utilization": 0.9715138288963453,
+    "realized_revenue_ratio": 0.7781361424344101,
+    "in_sample_bill_window_revenue_ratio": 0.7530157780200271,
+    "foresight_saving_share": 0.24698422197997288,
+    "gap_planned_minus_realized": 0.022685932068293224,
+    "gap_foresight_minus_realized": 0.02512036441438302,
+    "n_committers": 5570,
+    "planned_discount_on_covered": 0.2485740263951757,
+    "planned_breakage_revenue": 0.004024236761292517,
+    "realized_discount_on_covered": 0.24143622112830396,
+    "realized_breakage_revenue": 0.019572363562714024,
+    "foresight_discount_on_covered": 0.2509974977441654,
+    "foresight_breakage_revenue": 0.0040132757641924794
+  },
+  "F_d_3y": {
+    "planned_saving_share": 0.4628099579033771,
+    "realized_saving_share": 0.4357901395389831,
+    "share_committers_losing": 0.044283697953422727,
+    "n_committers_losing": 251,
+    "loss_usage_share": 0.005947021266081057,
+    "planned_utilization": 0.9748355412352708,
+    "realized_utilization": 0.950220466704716,
+    "realized_revenue_ratio": 0.5642098604610168,
+    "in_sample_bill_window_revenue_ratio": 0.5334328010341467,
+    "foresight_saving_share": 0.46656719896585336,
+    "gap_planned_minus_realized": 0.027019818364393988,
+    "gap_foresight_minus_realized": 0.030777059426870288,
+    "n_committers": 5668,
+    "planned_discount_on_covered": 0.4754453104657446,
+    "planned_breakage_revenue": 0.012635352562367396,
+    "realized_discount_on_covered": 0.4606336315488108,
+    "realized_breakage_revenue": 0.024843492009827748,
+    "foresight_discount_on_covered": 0.47540152436556843,
+    "foresight_breakage_revenue": 0.008834325399715074
+  },
+  "P6_gap_monotone_up_in_d": false,
+  "P6_trend_statistic": "Spearman correlation with d over the 80 positive grid points (chosen after the plan)",
+  "P6_losing_share_committers_monotone_up_in_d": false,
+  "P6_spearman_d_vs_losing_share_committers": -0.9041022034692922,
+  "P6_losing_share_committers_steps_up": 22,
+  "P6_spearman_d_vs_losing_share_all_subscriptions": -0.8446650616067352,
+  "P6_n_adjacent_steps": 79,
+  "P6_spearman_d_vs_gap": 0.9829582747304267,
+  "P6_gap_steps_down": 14,
+  "P6_spearman_d_vs_gap_foresight": 0.9149554617909049,
+  "robustness": {
+    "R1": {
+      "d_1y": {
+        "commit_rate": 0.8596491228070176,
+        "commit_usage_share": 0.9906882875452251,
+        "coverage": 0.9218832908477147,
+        "utilization": 0.9910396293228367,
+        "saving_share": 0.23875130895490237,
+        "saving_share_median_unweighted": 0.2649288247995578,
+        "revenue_ratio": 0.7612486910450976,
+        "discount_on_covered": 0.2448724247340871,
+        "breakage_revenue": 0.0061211157791847244,
+        "breakage_over_discount": 0.02499716244420658,
+        "top_decile_share_of_savings": 0.7668779619909339,
+        "top_decile_share_of_usage": 0.7703720935993337,
+        "decile_commit_rates": [
+          0.0297339593114241,
+          0.8369905956112853,
+          0.8887147335423198,
+          0.9311424100156495,
+          0.9341692789968652,
+          0.9937304075235109,
+          0.9968701095461658,
+          0.9984326018808778,
+          0.9952978056426333,
+          0.9921752738654147
+        ],
+        "decile_coverage": [
+          0.07455715349130314,
+          0.7567934736036477,
+          0.828379942470436,
+          0.868673728892245,
+          0.7990647550110973,
+          0.9366193179741928,
+          0.9625803420689956,
+          0.9641341885665891,
+          0.9404962221942607,
+          0.9191485503222825
+        ],
+        "decile_share_of_savings": [
+          1.815331587840597e-05,
+          0.001837366513750909,
+          0.0043227403849277046,
+          0.008261337466699329,
+          0.012649132329101738,
+          0.025999484731098206,
+          0.04079062962163115,
+          0.056111011988326465,
+          0.08313218165765218,
+          0.7668779619909339
+        ],
+        "decile_share_of_usage": [
+          0.000543965511514699,
+          0.002307923012623098,
+          0.004864778768231596,
+          0.008791763942008151,
+          0.014844167610329835,
+          0.025567283289726146,
+          0.038539557130469304,
+          0.05296739633895228,
+          0.08120107079681113,
+          0.7703720935993337
+        ]
+      },
+      "d_3y": {
+        "commit_rate": 0.8826754385964912,
+        "commit_usage_share": 0.9963203935683443,
+        "coverage": 0.9534667838595063,
+        "utilization": 0.971523219126827,
+        "saving_share": 0.4556245334121425,
+        "saving_share_median_unweighted": 0.49171463492001893,
+        "revenue_ratio": 0.5443754665878575,
+        "discount_on_covered": 0.4698014780875393,
+        "breakage_revenue": 0.014176944675396827,
+        "breakage_over_discount": 0.030176458220412837,
+        "top_decile_share_of_savings": 0.7682187087346252,
+        "top_decile_share_of_usage": 0.7703720935993337,
+        "decile_commit_rates": [
+          0.0892018779342723,
+          0.8793103448275862,
+          0.9169278996865203,
+          0.971830985915493,
+          0.9827586206896551,
+          0.9984326018808778,
+          0.9968701095461658,
+          1.0,
+          0.9968652037617555,
+          0.9953051643192489
+        ],
+        "decile_coverage": [
+          0.1930555945673619,
+          0.8174928040252696,
+          0.8768265008847422,
+          0.911687210214338,
+          0.8685164761036741,
+          0.9677549363669191,
+          0.9754047884501293,
+          0.9796242107616661,
+          0.9638843679430198,
+          0.9525405116144959
+        ],
+        "decile_share_of_savings": [
+          5.635302273437555e-05,
+          0.0019019436638724194,
+          0.004390948941489838,
+          0.008311943943466758,
+          0.013010726502821915,
+          0.026013144774012193,
+          0.0401408569776104,
+          0.05530280185234526,
+          0.0826525715870216,
+          0.7682187087346252
+        ],
+        "decile_share_of_usage": [
+          0.000543965511514699,
+          0.002307923012623098,
+          0.004864778768231596,
+          0.008791763942008151,
+          0.014844167610329835,
+          0.025567283289726146,
+          0.038539557130469304,
+          0.05296739633895228,
+          0.08120107079681113,
+          0.7703720935993337
+        ]
+      },
+      "n": 6384,
+      "spearman_logsize_idle": -0.543953855639719,
+      "spearman_logsize_cv": -0.17522354903878168,
+      "P1_mismatches": 0,
+      "P3_coverage_monotone_up": true,
+      "P3_utilization_monotone_down": true,
+      "P4_saving_share_monotone_up": true,
+      "P5_revenue_monotone_down": true
+    },
+    "R2": {
+      "d_1y": {
+        "commit_rate": 0.8253156945279615,
+        "commit_usage_share": 0.9907388164075748,
+        "coverage": 0.9231921683084207,
+        "utilization": 0.9914695705111931,
+        "saving_share": 0.2393869390069119,
+        "saving_share_median_unweighted": 0.2640440799331397,
+        "revenue_ratio": 0.7606130609930881,
+        "discount_on_covered": 0.24522009129954586,
+        "breakage_revenue": 0.005833152292633947,
+        "breakage_over_discount": 0.023787415874943645,
+        "top_decile_share_of_savings": 0.7717366595742718,
+        "top_decile_share_of_usage": 0.7756708846800986,
+        "decile_commit_rates": [
+          0.0,
+          0.6285714285714286,
+          0.7969924812030075,
+          0.9473684210526315,
+          0.9187969924812031,
+          0.9789473684210527,
+          0.9969924812030075,
+          0.9984962406015038,
+          0.9954887218045113,
+          0.9924924924924925
+        ],
+        "decile_coverage": [
+          0.0,
+          0.7453331518954506,
+          0.7435255082113259,
+          0.9068289448267348,
+          0.7978666708799976,
+          0.9062618970833968,
+          0.9659262183219952,
+          0.9647927803998821,
+          0.9481860871490901,
+          0.9200108399495557
+        ],
+        "decile_share_of_savings": [
+          0.0,
+          0.0013506957949424388,
+          0.0031999057937646814,
+          0.007791223585878519,
+          0.011624292008938601,
+          0.02362685346815703,
+          0.040353070299743915,
+          0.05662903693077051,
+          0.08368826254353229,
+          0.7717366595742718
+        ],
+        "decile_share_of_usage": [
+          0.00012807442379264314,
+          0.0016883740977369003,
+          0.004094637693651436,
+          0.007917014904060393,
+          0.013712105859144027,
+          0.024166563843193944,
+          0.038103079327775465,
+          0.05350685218436734,
+          0.08101241298617928,
+          0.7756708846800986
+        ]
+      },
+      "d_3y": {
+        "commit_rate": 0.8475646422128683,
+        "commit_usage_share": 0.9964158070801208,
+        "coverage": 0.9544646706641107,
+        "utilization": 0.972195150113221,
+        "saving_share": 0.45644582745647416,
+        "saving_share_median_unweighted": 0.49054653527362924,
+        "revenue_ratio": 0.5435541725435258,
+        "discount_on_covered": 0.47029316663265,
+        "breakage_revenue": 0.013847339176175685,
+        "breakage_over_discount": 0.029444057789153377,
+        "top_decile_share_of_savings": 0.7731380497573587,
+        "top_decile_share_of_usage": 0.7756708846800986,
+        "decile_commit_rates": [
+          0.003003003003003003,
+          0.6887218045112782,
+          0.8571428571428571,
+          0.9654135338345865,
+          0.9774436090225563,
+          0.9954887218045113,
+          0.9969924812030075,
+          1.0,
+          0.9969924812030075,
+          0.9954954954954955
+        ],
+        "decile_coverage": [
+          0.003616142710953384,
+          0.7871771356859568,
+          0.8129101666806743,
+          0.9381647207647035,
+          0.8605704842810913,
+          0.9501456675437052,
+          0.9772791326507871,
+          0.9803956646817168,
+          0.9692995304913581,
+          0.9532349638794557
+        ],
+        "decile_share_of_savings": [
+          1.6273082223241294e-07,
+          0.0013660596366502334,
+          0.0033331925404741117,
+          0.007784093046960341,
+          0.011944471119249811,
+          0.023835953194586743,
+          0.03972913376692226,
+          0.05583053219171796,
+          0.08303835201525765,
+          0.7731380497573587
+        ],
+        "decile_share_of_usage": [
+          0.00012807442379264314,
+          0.0016883740977369003,
+          0.004094637693651436,
+          0.007917014904060393,
+          0.013712105859144027,
+          0.024166563843193944,
+          0.038103079327775465,
+          0.05350685218436734,
+          0.08101241298617928,
+          0.7756708846800986
+        ]
+      },
+      "n": 6652,
+      "spearman_logsize_idle": -0.6119252428455422,
+      "spearman_logsize_cv": -0.27455477980544124,
+      "P1_mismatches": 0,
+      "P3_coverage_monotone_up": true,
+      "P3_utilization_monotone_down": true,
+      "P4_saving_share_monotone_up": true,
+      "P5_revenue_monotone_down": true
+    }
+  },
+  "example_profiles": {
+    "cv_p10": {
+      "sub_idx": 2,
+      "cv": 0.0,
+      "target_cv": 0.0,
+      "mean_vcpu": 76.0,
+      "idle_share": 0.0
+    },
+    "cv_p50": {
+      "sub_idx": 3171,
+      "cv": 0.012749935,
+      "target_cv": 0.0127601425,
+      "mean_vcpu": 4038.2803,
+      "idle_share": 0.0
+    },
+    "cv_p90": {
+      "sub_idx": 499,
+      "cv": 0.28948194,
+      "target_cv": 0.28877085000000063,
+      "mean_vcpu": 150.02829,
+      "idle_share": 0.0
+    }
+  }
+}

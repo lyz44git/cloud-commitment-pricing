@@ -1,0 +1,121 @@
+{
+  "d_1y": 0.26562193627450986,
+  "d_3y": 0.4927297794117647,
+  "S1_summary": [
+    {
+      "sigma_1y": 0.0,
+      "expected_saving_share": 0.45562275117011025,
+      "provider_expected_revenue_ratio": 0.5443772488298896,
+      "commit_1y_over_mean_usage": 0.9302147537694677,
+      "commit_3y_over_mean_usage": 0.9814104649929061
+    },
+    {
+      "sigma_1y": 0.1,
+      "expected_saving_share": 0.4004144233738594,
+      "provider_expected_revenue_ratio": 0.5995855766261405,
+      "commit_1y_over_mean_usage": 0.8809464824446902,
+      "commit_3y_over_mean_usage": 0.962914909117048
+    },
+    {
+      "sigma_1y": 0.2,
+      "expected_saving_share": 0.3405761421044492,
+      "provider_expected_revenue_ratio": 0.6594238578955507,
+      "commit_1y_over_mean_usage": 0.8199971682673226,
+      "commit_3y_over_mean_usage": 0.9159437508661108
+    },
+    {
+      "sigma_1y": 0.3,
+      "expected_saving_share": 0.283003145082786,
+      "provider_expected_revenue_ratio": 0.7169968549172139,
+      "commit_1y_over_mean_usage": 0.7542266422994243,
+      "commit_3y_over_mean_usage": 0.8468517341589509
+    },
+    {
+      "sigma_1y": 0.5,
+      "expected_saving_share": 0.18317092852319575,
+      "provider_expected_revenue_ratio": 0.8168290714768042,
+      "commit_1y_over_mean_usage": 0.6185424451584361,
+      "commit_3y_over_mean_usage": 0.666015230192184
+    }
+  ],
+  "P7_3yr_share_nonincreasing": true,
+  "P7_3yr_share_any_strict_decline": false,
+  "P7_3yr_vs_1yr_choosers": [
+    {
+      "sigma_1y": 0.0,
+      "option": "1yr",
+      "share_subscriptions": 0.0,
+      "median_cv": null,
+      "median_idle_share": null
+    },
+    {
+      "sigma_1y": 0.0,
+      "option": "3yr",
+      "share_subscriptions": 0.8426798265290862,
+      "median_cv": 0.00031056826,
+      "median_idle_share": 0.0
+    },
+    {
+      "sigma_1y": 0.1,
+      "option": "1yr",
+      "share_subscriptions": 0.0,
+      "median_cv": null,
+      "median_idle_share": null
+    },
+    {
+      "sigma_1y": 0.1,
+      "option": "3yr",
+      "share_subscriptions": 0.8426798265290862,
+      "median_cv": 0.00031056826,
+      "median_idle_share": 0.0
+    },
+    {
+      "sigma_1y": 0.2,
+      "option": "1yr",
+      "share_subscriptions": 0.0,
+      "median_cv": null,
+      "median_idle_share": null
+    },
+    {
+      "sigma_1y": 0.2,
+      "option": "3yr",
+      "share_subscriptions": 0.8426798265290862,
+      "median_cv": 0.00031056826,
+      "median_idle_share": 0.0
+    },
+    {
+      "sigma_1y": 0.3,
+      "option": "1yr",
+      "share_subscriptions": 0.0,
+      "median_cv": null,
+      "median_idle_share": null
+    },
+    {
+      "sigma_1y": 0.3,
+      "option": "3yr",
+      "share_subscriptions": 0.8426798265290862,
+      "median_cv": 0.00031056826,
+      "median_idle_share": 0.0
+    },
+    {
+      "sigma_1y": 0.5,
+      "option": "1yr",
+      "share_subscriptions": 0.0,
+      "median_cv": null,
+      "median_idle_share": null
+    },
+    {
+      "sigma_1y": 0.5,
+      "option": "3yr",
+      "share_subscriptions": 0.8426798265290862,
+      "median_cv": 0.00031056826,
+      "median_idle_share": 0.0
+    }
+  ],
+  "P8_cells_with_positive_revenue_max_d": 16,
+  "P8_n_cells": 16,
+  "P8_revenue_max_d_minus_d_rival_minus_switch": [
+    0.0,
+    0.01
+  ]
+}

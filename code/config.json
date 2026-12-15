@@ -1,0 +1,49 @@
+{
+  "instance_types": [
+    "m5.large",
+    "m6i.large",
+    "m7i.large",
+    "c6i.large",
+    "r6i.large",
+    "m6g.large",
+    "m7g.large",
+    "t3.medium"
+  ],
+  "region": "us-east-1",
+  "ec2_offer_version": "20261211174825",
+  "savings_plan_offer_version": "20261211024853",
+  "oos_choose_hours": [
+    0,
+    360
+  ],
+  "oos_bill_hours": [
+    360,
+    719
+  ],
+  "s1_sigma_1y": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "s1_nodes": 50,
+  "s2_rival_discount": [
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "s2_switch_cost": [
+    0.0,
+    0.02,
+    0.05,
+    0.1
+  ],
+  "r1_min_vcpu_hours": 24,
+  "seed": 20261213,
+  "r2_keep_hours": [
+    24,
+    696
+  ]
+}
